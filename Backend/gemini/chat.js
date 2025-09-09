@@ -8,7 +8,7 @@ const {
   HarmBlockThreshold,
 } = require("@google/generative-ai");
 
-const MODEL_NAME = "gemini-2.0-flash";
+const MODEL_NAME = "gemini-2.5-flash";
 const API_KEY = String(process.env.GEMINI_KEY);
 
 const generationConfig = {
